@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="860" height="460" rx="16" fill="#ffffff"/>
+  <text x="430" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Wiring</text>
+
+  <!-- Pico -->
+  <rect x="40" y="70" width="250" height="330" rx="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="165" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#1b5e20">Raspberry Pi Pico</text>
+  <g font-size="14" fill="#1f2328">
+    <text x="270" y="150" text-anchor="end">GP16 (UART0 TX)</text>
+    <text x="270" y="200" text-anchor="end">GP11 (input)</text>
+    <text x="270" y="270" text-anchor="end">GP15 (input, pull-up)</text>
+    <text x="270" y="330" text-anchor="end">GP13 (output)</text>
+    <text x="270" y="380" text-anchor="end">VSYS / GND</text>
+  </g>
+  <g fill="#2e7d32">
+    <circle cx="290" cy="145" r="5"/><circle cx="290" cy="195" r="5"/>
+    <circle cx="290" cy="265" r="5"/><circle cx="290" cy="325" r="5"/><circle cx="290" cy="375" r="5"/>
+  </g>
+
+  <!-- FN-M16P -->
+  <rect x="560" y="70" width="260" height="170" rx="12" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="690" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#0d47a1">FN-M16P MP3 module</text>
+  <text x="690" y="120" text-anchor="middle" font-size="12" fill="#455a64">microSD card with 001.mp3, 002.mp3 …</text>
+  <g font-size="14" fill="#1f2328">
+    <text x="580" y="150">RX</text>
+    <text x="580" y="200">BUSY</text>
+    <text x="580" y="230" font-size="12" fill="#455a64">VCC / GND · speaker on SPK1 / SPK2</text>
+  </g>
+  <g fill="#1565c0"><circle cx="560" cy="145" r="5"/><circle cx="560" cy="195" r="5"/></g>
+
+  <!-- wires -->
+  <line x1="290" y1="145" x2="560" y2="145" stroke="#1565c0" stroke-width="3"/>
+  <text x="425" y="137" text-anchor="middle" font-size="12" fill="#1565c0">serial commands, 9600 baud →</text>
+  <line x1="560" y1="195" x2="290" y2="195" stroke="#6a1b9a" stroke-width="3"/>
+  <text x="425" y="187" text-anchor="middle" font-size="12" fill="#6a1b9a">← HIGH = idle, LOW = playing</text>
+
+  <!-- button -->
+  <line x1="290" y1="265" x2="560" y2="265" stroke="#e65100" stroke-width="3"/>
+  <rect x="560" y="250" width="120" height="32" rx="8" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+  <text x="620" y="271" text-anchor="middle" font-size="14" fill="#1f2328">Push button</text>
+  <line x1="680" y1="266" x2="740" y2="266" stroke="#555" stroke-width="2"/>
+  <text x="750" y="271" font-size="14" fill="#1f2328">GND</text>
+
+  <!-- LED -->
+  <line x1="290" y1="325" x2="440" y2="325" stroke="#c62828" stroke-width="3"/>
+  <rect x="440" y="311" width="90" height="28" rx="6" fill="#fafafa" stroke="#555" stroke-width="2"/>
+  <text x="485" y="330" text-anchor="middle" font-size="13" fill="#1f2328">~330 Ω</text>
+  <line x1="530" y1="325" x2="560" y2="325" stroke="#555" stroke-width="2"/>
+  <rect x="560" y="310" width="120" height="32" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+  <text x="620" y="331" text-anchor="middle" font-size="14" fill="#1f2328">LED</text>
+  <line x1="680" y1="326" x2="740" y2="326" stroke="#555" stroke-width="2"/>
+  <text x="750" y="331" font-size="14" fill="#1f2328">GND</text>
+
+  <!-- power -->
+  <line x1="290" y1="375" x2="550" y2="375" stroke="#555" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="425" y="367" text-anchor="middle" font-size="12" fill="#555">battery + common ground</text>
+  <rect x="560" y="358" width="170" height="34" rx="8" fill="#fffde7" stroke="#f9a825" stroke-width="2"/>
+  <text x="645" y="380" text-anchor="middle" font-size="14" fill="#1f2328">3×AAA (~4.5 V)</text>
+  <text x="738" y="380" font-size="12" fill="#455a64">+ module VCC</text>
+
+  <text x="430" y="440" text-anchor="middle" font-size="12" fill="#455a64">Pin numbers are the GPIO numbers used in src/main.cpp. The LED resistor value is a typical choice, not set by the code.</text>
+</svg>
